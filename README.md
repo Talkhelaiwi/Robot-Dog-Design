@@ -1,7 +1,7 @@
-# 🤖 Robot Dog Design
+#  Robot Dog Design
 
 ## Overview
-This project presents a simple 3D robot dog concept designed in Tinkercad for a Summer Training mechanical design project. The design focuses on a simple, stable, and practical quadruped robot structure.
+This project about a simple 3D robot dog  designed in Tinkercad . The design focuses on a simple, stable, and practical quadruped robot structure.
 
 ---
 
@@ -20,7 +20,7 @@ This project presents a simple 3D robot dog concept designed in Tinkercad for a 
 
 ---
 
-## Joints and Degrees of Freedom (DOF)
+## Joints and Degrees of Freedom 
 - The robot is designed with basic leg joints.
 - Estimated Degrees of Freedom: 8 DOF (2 DOF per leg).
 - The joints allow forward and backward movement for walking.
@@ -76,3 +76,12 @@ This walking method provides excellent stability and is suitable for beginner ro
 - Battery weight affecting balance.
 - Mechanical friction between moving parts.
 
+---
+
+## Information abt the Project
+
+software Used : Tinkercad
+
+
+Turki Alkhelaiwi 
+Smart Methods 
