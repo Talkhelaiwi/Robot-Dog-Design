@@ -80,8 +80,8 @@ This walking method provides excellent stability and is suitable for beginner ro
 
 ## Information abt the Project
 
-software Used : Tinkercad
+Software Used : Tinkercad
 
 
-Turki Alkhelaiwi 
-Smart Methods 
+Turki Alkhelaiwi for
+Smart Methods Summer Training 
