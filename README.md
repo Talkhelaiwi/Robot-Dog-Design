@@ -76,6 +76,3 @@ This walking method provides excellent stability and is suitable for beginner ro
 - Battery weight affecting balance.
 - Mechanical friction between moving parts.
 
--
-
-Designer: *(Your Name)*
