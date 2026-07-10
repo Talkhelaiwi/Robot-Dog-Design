@@ -76,11 +76,6 @@ This walking method provides excellent stability and is suitable for beginner ro
 - Battery weight affecting balance.
 - Mechanical friction between moving parts.
 
----
-
-## Software Used
-- Tinkercad for 3D modeling.
-
-Purpose: Summer Training Mechanical Design Project
+-
 
 Designer: *(Your Name)*
